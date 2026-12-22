@@ -1,6 +1,8 @@
 <h1>Hi, I'm Nicholas! <a href="https://www.linkedin.com/in/nicholas-d-hudson/">IT Professional</a></h1>
 
 <h2> 🖥️ IT Projects:</h2>
+<br/><b>Learn to Code</b>
+<br/>• <a href="https://github.com/NicholasHudsonIT/Learn-to-Code-Project.git">Learn To Code Lab</a>
 <br/><b>Active Directory</b>
 <br/>• <a href="https://github.com/NicholasHudsonIT/Active-Directory-Home-Lab">Active Directory Lab</a>
 <br/><b>Building Intuition for DNS</b>

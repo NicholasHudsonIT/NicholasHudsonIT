@@ -1,4 +1,4 @@
-<h1>Hi, I'm Nicholas! <a href="https://www.linkedin.com/in/nicholas-d-hudson/">Enterprise Systems Analyst | Identity & Endpoint (AD, Okta, Intune) | Security+</a></h1>
+<h1>Hi, I'm Nicholas! <a href="https://www.linkedin.com/in/nicholas-d-hudson/">Enterprise Systems Analyst</a> | Identity & Endpoint (AD, Okta, Intune) | CompTIA Security+</h1>
 I manage identities, devices and email across Microsoft 365, Entra ID, Okta and Intune
 and I'm building toward a career in Cloud Network Engineering. Here you'll find my home labs and projects.
 

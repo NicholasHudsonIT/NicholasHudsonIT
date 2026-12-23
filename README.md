@@ -7,7 +7,7 @@ and I'm building toward a career in Cloud Network Engineering. Here you'll find 
 **Professional**
 - **Identity & access:** Active Directory, Okta
 - **Endpoint management:** Microsoft Intune
-- **Networking (Cisco Meraki)**: Network and access point troubleshooting, packet capture analysis, new site deployments, configuration templates
+- **Networking (Cisco Meraki & Ubiquit UniFi)**: Network and access point troubleshooting, packet captures, DHCP issues, new site deployments, configuration templates
 
 **Labs & coursework**
 - **Security monitoring:** Microsoft Sentinel, Log Analytics

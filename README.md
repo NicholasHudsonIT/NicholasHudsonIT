@@ -1,4 +1,4 @@
-<h1>Hi, I'm Nicholas! <a href="https://www.linkedin.com/in/nicholas-d-hudson/">IT Professional</a></h1>
+<h1>Hi, I'm Nicholas! <a href="https://www.linkedin.com/in/nicholas-d-hudson/">Enterprise Systems Analyst | Identity & Endpoint (AD, Okta, Intune) | Security+</a></h1>
 
 <h2> 🖥️ IT Projects:</h2>
 <br/><b>Learn to Code - Cloud Engineering</b>

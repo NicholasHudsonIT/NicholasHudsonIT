@@ -1,7 +1,6 @@
 <h1>Hi, I'm Nicholas! <a href="https://www.linkedin.com/in/nicholas-d-hudson/">Enterprise Systems Analyst | Identity & Endpoint (AD, Okta, Intune) | Security+</a></h1>
 I work with Active Directory, Okta and Intune to manage identities and devices, 
-and I'm building toward a career in cybersecurity. Here you'll find my home labs 
-and security projects.
+and I'm building toward a career in Cloud Network Engineering. Here you'll find my home labs and projects.
 
 ## 🛠️ Skills
 

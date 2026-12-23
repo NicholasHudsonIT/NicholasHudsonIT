@@ -21,8 +21,8 @@
 
 
 <h2> 📄 Certifications:</h2>
-<br/>• <a href="https://drive.google.com/file/d/1imM61CgmQzWE8P53NbhnRZw2faTV3FX5/view?usp=drive_link">CompTIA Security+</a>
-<br/>• <a href="https://drive.google.com/file/d/1MCfS9IenfWcof9CtvIJsWm7n9pCJ_rhe/view?usp=sharing">Google Cybersecurity Professional</a>
+<br/>• <a href="https://www.credly.com/badges/1b6765a6-003d-46ac-aae0-5baf39e41bd1/public_url">CompTIA Security+</a>
+<br/>• <a href="https://www.credly.com/badges/848412a7-ba16-4acb-8df0-31a64ed4906a/public_url">Google Cybersecurity Professional</a>
 <br/>• <a href="https://drive.google.com/file/d/1ER0vGQ_RcGd8_Pld8xU29nBGlVxseUKp/view?usp=sharing">Qualys Vulnerabiliy Management Detection & Response Professional</a>
 <br/>• <a href="https://drive.google.com/file/d/1GSVRR1vmYLQpX61XKr78VwlpelkFiZxK/view?usp=drivesdk">AWS Security Management & AWS Security Specialist</a>
 <br/>• <a href="https://drive.google.com/file/d/1W0mAIRXWbGmBrsCudrR_2XXoGrk56zLe/view?usp=sharing">Practical Wireless Networks Hacking from Scratch</a>
